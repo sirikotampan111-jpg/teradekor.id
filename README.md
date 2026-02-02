@@ -1,2 +1,1 @@
-# teradekor.id
-web
+taradeko
