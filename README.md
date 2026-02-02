@@ -1,0 +1,2 @@
+# teradekor.id
+web
